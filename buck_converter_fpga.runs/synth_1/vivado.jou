@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed May 27 00:20:41 2026
+# Process ID         : 33872
+# Current directory  : F:/buck_converter_fpga/buck_converter_fpga.runs/synth_1
+# Command line       : vivado.exe -log smart_power_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source smart_power_top.tcl
+# Log file           : F:/buck_converter_fpga/buck_converter_fpga.runs/synth_1/smart_power_top.vds
+# Journal file       : F:/buck_converter_fpga/buck_converter_fpga.runs/synth_1\vivado.jou
+# Running On         : matezescupc
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+# CPU Frequency      : 3793 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 29797 MB
+# Swap memory        : 4768 MB
+# Total Virtual      : 34565 MB
+# Available Virtual  : 2956 MB
+#-----------------------------------------------------------
+source smart_power_top.tcl -notrace
